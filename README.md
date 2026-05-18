@@ -59,12 +59,7 @@ streamlit run app/streamlit_app.py
 
 ---
 
-## 📸 Screenshots
-
-Add dashboard screenshots here.
-
----
 
 ## 👨‍💻 Author
 
-Your Name
+Sandarv Lamichhane
