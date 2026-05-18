@@ -59,6 +59,9 @@ streamlit run app/streamlit_app.py
 
 ---
 
+## Live app link:
+https://customer-churn-prediction-ml-jnyxot7usptmwpezrorvwu.streamlit.app/
+
 
 ## 👨‍💻 Author
 
