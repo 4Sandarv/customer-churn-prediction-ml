@@ -1,0 +1,30 @@
+# ============================================================
+# Customer Churn Prediction System — Python Dependencies
+# Compatible with Python 3.9+ | Streamlit Cloud Ready
+# ============================================================
+
+# ── Core Data Science ────────────────────────────────────────
+numpy==1.26.4
+pandas==2.2.2
+
+# ── Machine Learning ─────────────────────────────────────────
+scikit-learn==1.4.2
+joblib==1.4.2
+imbalanced-learn==0.12.3
+
+# ── Visualisation ────────────────────────────────────────────
+matplotlib==3.8.4
+seaborn==0.13.2
+
+# ── Web Application ──────────────────────────────────────────
+streamlit==1.35.0
+
+# ── Notebook Support (local dev only) ────────────────────────
+# jupyter and ipykernel are NOT required by Streamlit Cloud,
+# but are needed locally to open churn_analysis.ipynb
+jupyter==1.0.0
+ipykernel==6.29.4
+
+# ── Utilities ────────────────────────────────────────────────
+Pillow==10.3.0          # image loading in Streamlit
+plotly==5.22.0          # interactive charts (optional upgrade)
