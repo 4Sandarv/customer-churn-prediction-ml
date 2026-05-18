@@ -65,4 +65,4 @@ https://customer-churn-prediction-ml-jnyxot7usptmwpezrorvwu.streamlit.app/
 
 ## 👨‍💻 Author
 
-Sandarv Lamichhane
+SANDARV LAMICHHANE
